@@ -1,0 +1,36 @@
+{
+  "name": "voskhod13-backend",
+  "version": "2.0.0",
+  "description": "Backend API для Восход-13 V2",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "prisma:migrate": "npx prisma migrate dev",
+    "prisma:generate": "npx prisma generate",
+    "worker": "node src/worker/modsWorker.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.7.1",
+    "@aws-sdk/client-s3": "^3.470.0",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "bcrypt": "^5.1.1",
+    "jsonwebtoken": "^9.0.2",
+    "joi": "^17.11.0",
+    "ioredis": "^5.3.2",
+    "bullmq": "^5.1.0",
+    "node-fetch": "^2.7.0",
+    "@sendgrid/mail": "^7.7.0",
+    "twilio": "^4.19.0",
+    "multer": "^1.4.5-lts.1",
+    "uuid": "^9.0.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "prisma": "^5.7.1"
+  }
+}
